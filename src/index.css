@@ -1,0 +1,89 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #eef2f6;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  max-width: 620px;
+  margin: 50px auto;
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+h1 {
+  text-align: center;
+  color: #1e293b;
+  margin-bottom: 5px;
+}
+
+.subtitle {
+  text-align: center;
+  color: #64748b;
+  font-size: 14px;
+  margin-top: 0;
+  margin-bottom: 25px;
+}
+
+.mess-form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.mess-form input {
+  flex: 1;
+  padding: 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  font-size: 15px;
+}
+
+.mess-form button {
+  padding: 12px 20px;
+  background-color: #0d9488;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.mess-form button:hover {
+  background-color: #0f766e;
+}
+
+.mess-list {
+  list-style: none;
+  padding: 0;
+}
+
+.mess-list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f8fafc;
+  padding: 14px;
+  margin-bottom: 10px;
+  border-radius: 6px;
+  border-left: 4px solid #0d9488;
+  color: #334155;
+}
+
+.delete-btn {
+  background-color: #e11d48;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.delete-btn:hover {
+  background-color: #be123c;
+}
